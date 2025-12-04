@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>projet</title>
+    <link rel="stylesheet" href="projet style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>
+                <img src="images/logo.png" alt="Logo" class="header-logo">
+                Langages de Programmation
+            </h1>
+            <nav>
+                <button class="nav-btn active" onclick="showPage('accueil')">Accueil</button>
+                <button class="nav-btn" onclick="showPage('langages')">Langages Populaires</button>
+                <button class="nav-btn" onclick="showPage('ressources')">Ressources</button>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div id="accueil" class="page active">
+            <div class="content-card">
+                <h2>Bienvenue dans le Monde de la Programmation</h2>
+                <p>La programmation est l'art de créer des instructions que les ordinateurs peuvent exécuter. Chaque langage de programmation possède sa syntaxe unique, ses forces et ses cas d'usage spécifiques.</p>
+                
+                <div class="hero-video">
+                    <video autoplay muted loop class="full-width-video">
+                        <source src="videos/coding.mp4" type="video/mp4">
+                        Votre navigateur ne supporte pas la vidéo.
+                    </video>
+                </div>
+
+                <h3>Pourquoi apprendre à programmer ?</h3>
+                <p>La programmation développe la logique, la résolution de problèmes et ouvre des portes vers de nombreuses carrières passionnantes dans la technologie. Que vous souhaitiez créer des sites web, des applications mobiles, de l'intelligence artificielle ou des jeux vidéo, il existe un langage parfait pour vous.</p>
+
+                <div class="stats-container">
+                    <div class="stat-box">
+                        <div class="stat-number">700+</div>
+                        <div class="stat-label">Langages de programmation</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">27M+</div>
+                        <div class="stat-label">Développeurs dans le monde</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">∞</div>
+                        <div class="stat-label">Possibilités créatives</div>
+                    </div>
+                </div>
+
+                <h3>Comment choisir son premier langage ?</h3>
+                <p>Le choix dépend de vos objectifs : Python pour l'IA et data science, JavaScript pour le web, Java pour les applications d'entreprise, C++ pour les jeux et les systèmes haute performance. L'important est de commencer et de pratiquer régulièrement.</p>
+
+                <div class="code-snippet">
+<span class="comment">// Votre premier programme !</span>
+<span class="keyword">function</span> <span class="function">direBonjour</span>() {
+    <span class="keyword">console</span>.<span class="function">log</span>(<span class="string">"Bonjour, futur développeur!"</span>);
+}
+
+<span class="function">direBonjour</span>();
+                </div>
+
+                <h3>L'évolution des langages</h3>
+                <p>Depuis le langage machine des années 1940 jusqu'aux langages modernes comme Rust et Go, la programmation n'a cessé d'évoluer pour devenir plus accessible et puissante. Chaque décennie apporte son lot d'innovations qui transforment notre façon de coder.</p>
+                
+                <div class="image-placeholder">
+                    <img src="images/evolution.jpg" alt="Évolution de la programmation" class="full-width-img">
+                </div>
+            </div>
+        </div>
+
+        <!-- PAGE LANGAGES -->
+        <div id="langages" class="page">
+            <div class="content-card">
+                <h2>Les Langages les Plus Populaires</h2>
+                <p>Découvrez les langages de programmation les plus utilisés en 2024 et leurs applications principales.</p>
+
+                <div class="grid">
+                    <div class="lang-card">
+                        <img src="images/python.png" alt="Python" class="lang-icon-img">
+                        <h3>Python</h3>
+                        <p>Simple et puissant, idéal pour l'IA, data science, automation et développement web</p>
+                    </div>
+                    <div class="lang-card">
+                        <img src="images/javascript.webp" alt="JavaScript" class="lang-icon-img">
+                        <h3>JavaScript</h3>
+                        <p>Le langage du web, pour créer des sites interactifs et des applications full-stack</p>
+                    </div>
+                    <div class="lang-card">
+                        <img src="images/java.webp" alt="Java" class="lang-icon-img">
+                        <h3>Java</h3>
+                        <p>Robuste et portable, utilisé pour les applications d'entreprise et Android</p>
+                    </div>
+                    <div class="lang-card">
+                        <img src="images/cpp.png" alt="C++" class="lang-icon-img">
+                        <h3>C++</h3>
+                        <p>Performance maximale pour les jeux vidéo, systèmes embarqués et moteurs</p>
+                    </div>
+                    <div class="lang-card">
+                        <img src="images/csharp.png" alt="C#" class="lang-icon-img">
+                        <h3>C#</h3>
+                        <p>Développement Windows, jeux Unity et applications d'entreprise Microsoft</p>
+                    </div>
+                    <div class="lang-card">
+                        <img src="images/go.png" alt="Go" class="lang-icon-img">
+                        <h3>Go</h3>
+                        <p>Rapide et concurrent, parfait pour les services cloud et microservices</p>
+                    </div>
+                    <div class="lang-card">
+                        <img src="images/rust.jpg" alt="Rust" class="lang-icon-img">
+                        <h3>Rust</h3>
+                        <p>Sécurité mémoire garantie pour les systèmes critiques et performants</p>
+                    </div>
+                    <div class="lang-card">
+                        <img src="images/Typescript.png" alt="TypeScript" class="lang-icon-img">
+                        <h3>TypeScript</h3>
+                        <p>JavaScript typé pour des applications web plus sûres et maintenables</p>
+                    </div>
+                    <div class="lang-card">
+                        <img src="images/swift.png" alt="Swift" class="lang-icon-img">
+                        <h3>Swift</h3>
+                        <p>Développement d'applications iOS et macOS modernes et élégantes</p>
+                    </div>
+                </div>
+
+                <h3>Comparaison Rapide</h3>
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Langage</th>
+                            <th>Difficulté</th>
+                            <th>Usage Principal</th>
+                            <th>Popularité</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Python</strong></td>
+                            <td>Facile</td>
+                            <td>IA, Data Science, Web</td>
+                            <td>Très Haute</td>
+                        </tr>
+                        <tr>
+                            <td><strong>JavaScript</strong></td>
+                            <td>Moyen</td>
+                            <td>Développement Web</td>
+                            <td>Très Haute</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Java</strong></td>
+                            <td>Moyen</td>
+                            <td>Entreprise, Android</td>
+                            <td>Haute</td>
+                        </tr>
+                        <tr>
+                            <td><strong>C++</strong></td>
+                            <td>Difficile</td>
+                            <td>Jeux, Systèmes</td>
+                            <td>Haute</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Rust</strong></td>
+                            <td>Difficile</td>
+                            <td>Systèmes sûrs</td>
+                            <td>Moyenne</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Exemples de Code</h3>
+                <p><strong>Python - Hello World</strong></p>
+                <div class="code-snippet">
+<span class="comment"># Programme simple en Python</span>
+<span class="keyword">def</span> <span class="function">saluer</span>(nom):
+    <span class="keyword">return</span> <span class="string">f"Bonjour, {nom}!"</span>
+
+<span class="keyword">print</span>(<span class="function">saluer</span>(<span class="string">"Monde"</span>))
+                </div>
+
+                <p><strong>JavaScript - Fonction Interactive</strong></p>
+                <div class="code-snippet">
+<span class="comment">// Fonction JavaScript moderne</span>
+<span class="keyword">const</span> <span class="function">calculerSomme</span> = <span class="keyword">(a, b)</span> => {
+    <span class="keyword">return</span> a + b;
+};
+
+<span class="keyword">console</span>.<span class="function">log</span>(<span class="function">calculerSomme</span>(<span class="string">5, 3</span>)); <span class="comment">// 8</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- PAGE RESSOURCES -->
+<div id="ressources" class="page">
+    <div class="content-card">
+        <h2>Ressources pour Apprendre</h2>
+        <h3>Conseils pour Progresser</h3>
+        <div class="code-snippet">
+            <span class="comment">// Les 5 règles d'or du développeur</span>
+            <span class="keyword">1.</span> <span class="string">Pratiquez tous les jours</span> <span class="comment">// La régularité est clé</span>
+            <span class="keyword">2.</span> <span class="string">Lisez le code des autres</span> <span class="comment">// GitHub, open source</span>
+            <span class="keyword">3.</span> <span class="string">Construisez des projets personnels</span> <span class="comment">// Portfolio++</span>
+            <span class="keyword">4.</span> <span class="string">Rejoignez une communauté</span> <span class="comment">// Stack Overflow, Discord</span>
+            <span class="keyword">5.</span> <span class="string">N'ayez pas peur des erreurs</span> <span class="comment">// Elles font partie de l'apprentissage</span>
+        </div>
+            <h3>Parcours Recommandés</h3>
+            <p><strong>Pour le Développement Web :</strong></p>
+            <p>HTML & CSS → JavaScript → React ou Vue.js → Node.js → Bases de données (MongoDB/PostgreSQL)</p>
+            <p><strong>Pour la Data Science :</strong></p>
+            <p>Python → NumPy & Pandas → Matplotlib → Machine Learning (scikit-learn) → Deep Learning (TensorFlow/PyTorch)</p>
+            <p><strong>Pour le Développement Mobile :</strong></p>
+            <p>Option 1: Swift (iOS) ou Kotlin (Android) → Frameworks natifs</p>
+            <p>Option 2: React Native ou Flutter → Applications cross-platform</p>
+            <p><strong>Pour le Développement de Jeux :</strong></p>
+            <p>C# → Unity ou C++ → Unreal Engine</p>
+            <h3>Outils Essentiels</h3>
+            <div class="resources-grid">
+                <div class="resource-card">
+                <img src="images/vscode.png" alt="VS Code" class="resource-icon">
+                <h3>VS Code</h3>
+                <p>Éditeur de code léger et puissant avec extensions</p>
+            </div>
+            <div class="resource-card">
+                <img src="images/github.jpg" alt="GitHub" class="resource-icon">
+                <h3>Git & GitHub</h3>
+                <p>Contrôle de version et collaboration sur vos projets</p>
+            </div>
+            <div class="resource-card">
+                <img src="images/docker.png" alt="Docker" class="resource-icon">
+                <h3>Docker</h3>
+                <p>Conteneurisation pour des environnements reproductibles</p>
+            </div>
+            <div class="resource-card">
+                <img src="images/postman.png" alt="Postman" class="resource-icon">
+                <h3>Postman</h3>
+                <p>Test et documentation d'APIs REST</p>
+            </div>
+            </div>
+
+                <h3>Communautés Actives</h3>
+                <p>Rejoignez des développeurs du monde entier sur Stack Overflow, Reddit (r/programming, r/learnprogramming), Discord (serveurs dédiés par langage), et Twitter pour suivre les dernières tendances et obtenir de l'aide.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <h3>Continuez à Coder, Continuez à Apprendre</h3>
+        <p><em>Code is Poetry</em></p>
+        <p style="margin-top: 15px;">Bon courage dans votre aventure de programmation!</p>
+    </footer>
+
+    <script>
+        function showPage(pageId) {
+            const pages = document.querySelectorAll('.page');
+            const buttons = document.querySelectorAll('.nav-btn');
+            
+            pages.forEach(page => {
+                page.classList.remove('active');
+            });
+            
+            buttons.forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            document.getElementById(pageId).classList.add('active');
+            event.target.classList.add('active');
+            
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+
+</body>
+</html>
